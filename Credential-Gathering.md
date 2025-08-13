@@ -10,3 +10,6 @@ The source code for this collector is located here: https://github.com/m0xr4/Pil
 
 # Build the Source
 `cargo build --release`
+
+# NOTE
+This is not actually a collector which outputs can be imported to Pillage Suite but rather a standalone Tool to execute the Credential Gathering functionality from Pillage Suite. The HTML Report will be created, just like when you use the feature via Pillage Suite.
