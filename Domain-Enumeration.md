@@ -1,5 +1,5 @@
 # Source Code
-The source code for this collector is located here: https://github.com/m0xr4/PillageSuite-Collectors/tree/main/gather_creds
+The source code for this collector is located here: https://github.com/m0xr4/PillageSuite-Collectors/tree/main/ad-enum
 
 # Tool Usage
 
